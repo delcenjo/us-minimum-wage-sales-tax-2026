@@ -1,0 +1,52 @@
+state,slug,minimum_wage,tipped_rule,tipped_cash_wage,max_tip_credit,notes,page
+Alabama,alabama,7.25,tip_credit_allowed,2.13,5.12,"Alabama has no state minimum wage law, so the federal $7.25 applies.",https://paycheckgauge.com/alabama-minimum-wage/
+Alaska,alaska,14,full_minimum_wage_before_tips,14,,,https://paycheckgauge.com/minimum-wage-by-state/
+Arizona,arizona,15.15,tip_credit_allowed,12.15,3,,https://paycheckgauge.com/arizona-minimum-wage/
+Arkansas,arkansas,11,tip_credit_allowed,2.63,8.37,Applies to employers with 4 or more employees.,https://paycheckgauge.com/minimum-wage-by-state/
+California,california,16.9,full_minimum_wage_before_tips,16.9,,,https://paycheckgauge.com/california-minimum-wage/
+Colorado,colorado,15.16,tip_credit_allowed,12.14,3.02,,https://paycheckgauge.com/colorado-minimum-wage/
+Connecticut,connecticut,16.94,tip_credit_allowed,6.38,10.56,$6.38 in hotels and restaurants; $8.23 for bartenders who customarily receive tips.,https://paycheckgauge.com/connecticut-minimum-wage/
+Delaware,delaware,15,tip_credit_allowed,2.23,12.77,,https://paycheckgauge.com/minimum-wage-by-state/
+District of Columbia,district-of-columbia,18.4,tip_credit_allowed,10.3,8.1,,https://paycheckgauge.com/minimum-wage-by-state/
+Florida,florida,15,tip_credit_allowed,11.98,3.02,,https://paycheckgauge.com/florida-minimum-wage/
+Georgia,georgia,7.25,tip_credit_allowed,2.13,5.12,"Georgia's state rate is $5.15, but employers covered by federal law must pay the federal $7.25.",https://paycheckgauge.com/georgia-minimum-wage/
+Hawaii,hawaii,16,tip_credit_allowed,14.75,1.25,The tip credit is allowed only if the employee’s wages plus tips are at least $7.00 more than the minimum wage.,https://paycheckgauge.com/minimum-wage-by-state/
+Idaho,idaho,7.25,tip_credit_allowed,3.35,3.9,,https://paycheckgauge.com/minimum-wage-by-state/
+Illinois,illinois,15,tip_credit_allowed,9,6,"Applies to employers with 4 or more employees, excluding family members.",https://paycheckgauge.com/illinois-minimum-wage/
+Indiana,indiana,7.25,tip_credit_allowed,2.13,5.12,,https://paycheckgauge.com/indiana-minimum-wage/
+Iowa,iowa,7.25,tip_credit_allowed,4.35,2.9,,https://paycheckgauge.com/minimum-wage-by-state/
+Kansas,kansas,7.25,tip_credit_allowed,2.13,5.12,,https://paycheckgauge.com/minimum-wage-by-state/
+Kentucky,kentucky,7.25,tip_credit_allowed,2.13,5.12,,https://paycheckgauge.com/kentucky-minimum-wage/
+Louisiana,louisiana,7.25,tip_credit_allowed,2.13,5.12,"Louisiana has no state minimum wage law, so the federal $7.25 applies.",https://paycheckgauge.com/louisiana-minimum-wage/
+Maine,maine,15.1,tip_credit_allowed,7.55,7.55,,https://paycheckgauge.com/minimum-wage-by-state/
+Maryland,maryland,15,tip_credit_allowed,3.63,11.37,,https://paycheckgauge.com/maryland-minimum-wage/
+Massachusetts,massachusetts,15,tip_credit_allowed,6.75,8.25,,https://paycheckgauge.com/massachusetts-minimum-wage/
+Michigan,michigan,13.73,tip_credit_allowed,5.49,8.24,"Scheduled to rise to $15.00 on January 1, 2027.",https://paycheckgauge.com/michigan-minimum-wage/
+Minnesota,minnesota,11.41,full_minimum_wage_before_tips,11.41,,,https://paycheckgauge.com/minnesota-minimum-wage/
+Mississippi,mississippi,7.25,tip_credit_allowed,2.13,5.12,"Mississippi has no state minimum wage law, so the federal $7.25 applies.",https://paycheckgauge.com/minimum-wage-by-state/
+Missouri,missouri,15,tip_credit_allowed,7.5,7.5,,https://paycheckgauge.com/missouri-minimum-wage/
+Montana,montana,10.85,full_minimum_wage_before_tips,10.85,,"For businesses with gross annual sales over $110,000. $10.85 for businesses with gross annual sales over $110,000; $4.00 for small businesses not covered by the federal FLSA.",https://paycheckgauge.com/minimum-wage-by-state/
+Nebraska,nebraska,15,tip_credit_allowed,2.13,12.87,Applies to employers with 4 or more employees.,https://paycheckgauge.com/minimum-wage-by-state/
+Nevada,nevada,12,full_minimum_wage_before_tips,12,,,https://paycheckgauge.com/nevada-minimum-wage/
+New Hampshire,new-hampshire,7.25,tip_credit_allowed,3.27,3.98,,https://paycheckgauge.com/minimum-wage-by-state/
+New Jersey,new-jersey,15.92,tip_credit_allowed,6.05,9.87,$15.23 for employers with fewer than 6 employees and for seasonal work.,https://paycheckgauge.com/new-jersey-minimum-wage/
+New Mexico,new-mexico,12,tip_credit_allowed,3,9,,https://paycheckgauge.com/minimum-wage-by-state/
+New York,new-york,16,varies,,,"$17.00 in New York City, Nassau, Suffolk and Westchester counties; $16.00 in the rest of the state. Tipped workers’ minimum wage rates vary by region and type of employer (New York State Department of Labor).",https://paycheckgauge.com/new-york-minimum-wage/
+North Carolina,north-carolina,7.25,tip_credit_allowed,2.13,5.12,,https://paycheckgauge.com/north-carolina-minimum-wage/
+North Dakota,north-dakota,7.25,tip_credit_allowed,4.86,2.39,,https://paycheckgauge.com/minimum-wage-by-state/
+Ohio,ohio,11,tip_credit_allowed,5.5,5.5,"For employers with annual gross receipts of $405,000 or more; $7.25 below that. Employers with annual gross receipts of $405,000 or more.",https://paycheckgauge.com/ohio-minimum-wage/
+Oklahoma,oklahoma,7.25,tip_credit_allowed,2.13,5.12,"For employers with 10 or more full-time employees at one location or sales over $100,000; other employers may pay $2.00 under state law, but federal law sets $7.25 for covered employers.",https://paycheckgauge.com/oklahoma-minimum-wage/
+Oregon,oregon,15.55,full_minimum_wage_before_tips,15.55,,Standard rate; $16.80 in the Portland metro area and $14.55 in non-urban counties. $15.55 standard statewide; $16.80 in the Portland metro area; $14.55 in nonurban counties.,https://paycheckgauge.com/oregon-minimum-wage/
+Pennsylvania,pennsylvania,7.25,tip_credit_allowed,2.83,4.42,,https://paycheckgauge.com/pennsylvania-minimum-wage/
+Rhode Island,rhode-island,16,tip_credit_allowed,3.89,12.11,,https://paycheckgauge.com/minimum-wage-by-state/
+South Carolina,south-carolina,7.25,tip_credit_allowed,2.13,5.12,"South Carolina has no state minimum wage law, so the federal $7.25 applies.",https://paycheckgauge.com/south-carolina-minimum-wage/
+South Dakota,south-dakota,11.85,tip_credit_allowed,5.93,5.92,,https://paycheckgauge.com/minimum-wage-by-state/
+Tennessee,tennessee,7.25,tip_credit_allowed,2.13,5.12,"Tennessee has no state minimum wage law, so the federal $7.25 applies.",https://paycheckgauge.com/tennessee-minimum-wage/
+Texas,texas,7.25,tip_credit_allowed,2.13,5.12,Texas adopts the federal minimum wage by reference.,https://paycheckgauge.com/texas-minimum-wage/
+Utah,utah,7.25,tip_credit_allowed,2.13,5.12,,https://paycheckgauge.com/utah-minimum-wage/
+Vermont,vermont,14.42,tip_credit_allowed,7.21,7.21,,https://paycheckgauge.com/minimum-wage-by-state/
+Virginia,virginia,12.77,tip_credit_allowed,2.13,10.64,,https://paycheckgauge.com/virginia-minimum-wage/
+Washington,washington,17.13,full_minimum_wage_before_tips,17.13,,,https://paycheckgauge.com/washington-minimum-wage/
+West Virginia,west-virginia,8.75,tip_credit_allowed,2.62,6.13,For employers with 6 or more employees at one location.,https://paycheckgauge.com/minimum-wage-by-state/
+Wisconsin,wisconsin,7.25,tip_credit_allowed,2.33,4.92,,https://paycheckgauge.com/wisconsin-minimum-wage/
+Wyoming,wyoming,7.25,tip_credit_allowed,2.13,5.12,"Wyoming's state rate is $5.15, but employers covered by federal law must pay the federal $7.25.",https://paycheckgauge.com/minimum-wage-by-state/

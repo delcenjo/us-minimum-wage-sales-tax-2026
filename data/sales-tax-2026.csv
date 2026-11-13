@@ -1,0 +1,52 @@
+state,slug,state_rate,local_taxes,min_combined_rate,max_combined_rate,source,local_rate_lookup
+Alabama,alabama,4,yes,,,https://www.revenue.alabama.gov/sales-use/tax-rates/,https://www.alabamainteractive.org/ador_taxrate_lookup/welcome.action
+Alaska,alaska,0,yes,0,7,https://www.commerce.alaska.gov/web/dcra/LocalGovernmentResourceDesk/TaxationAssessment/SalesTax.aspx,
+Arizona,arizona,5.6,yes,,,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_07012026.pdf,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_07012026.pdf
+Arkansas,arkansas,6.5,yes,,,https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/sales-use-tax-rates/state-sales-use-tax-rates/,https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/sales-use-tax-rates/city-and-county-sales-use-tax-rates/
+California,california,7.25,yes,7.25,11.75,https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm,https://www.cdtfa.ca.gov/taxes-and-fees/rates.aspx
+Colorado,colorado,2.9,yes,,,https://tax.colorado.gov/sales-tax-guide,https://salestaxlookup.colorado.gov/
+Connecticut,connecticut,6.35,no,,,https://portal.ct.gov/drs/sales-tax/tax-information,
+Delaware,delaware,0,no,,,https://revenue.delaware.gov/business-tax-forms/exemption-certificates/,
+District of Columbia,district-of-columbia,6,no,,,https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs,
+Florida,florida,6,yes,6,8,https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx,https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf
+Georgia,georgia,4,yes,6,9,https://dor.georgia.gov/sales-tax-rates-general,https://dor.georgia.gov/sales-tax-rates-general
+Hawaii,hawaii,4,yes,4,4.5,https://tax.hawaii.gov/geninfo/get/,
+Idaho,idaho,6,yes,,,https://tax.idaho.gov/taxes/sales-use/online-guide/,https://tax.idaho.gov/taxes/sales-use/sales-tax/local-sales-tax/
+Illinois,illinois,6.25,yes,,,https://tax.illinois.gov/research/taxinformation/sales/rot/pio-101.html,https://mytax.illinois.gov/
+Indiana,indiana,7,no,,,https://www.in.gov/dor/i-am-a/business-corp/sales-tax/,
+Iowa,iowa,6,yes,6,7,https://revenue.iowa.gov/taxes/tax-guidance/general/iowa-taxfee-descriptions-and-rates,https://tax-mapper.iowa.gov/
+Kansas,kansas,6.5,yes,,,https://www.ksrevenue.gov/faqs-taxsales.html,
+Kentucky,kentucky,6,no,,,https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx,
+Louisiana,louisiana,5,yes,,,https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax/what-is-the-sales-tax-rate-in-louisiana/,
+Maine,maine,5.5,no,,,https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates,
+Maryland,maryland,6,no,,,https://www.marylandtaxes.gov/faq/sales-use.php,
+Massachusetts,massachusetts,6.25,no,,,https://www.mass.gov/guides/sales-and-use-tax,
+Michigan,michigan,6,no,,,https://www.michigan.gov/taxes/business-taxes/sales-use-tax,
+Minnesota,minnesota,6.875,yes,,,https://www.revenue.state.mn.us/guide/taxes-and-rates,https://www.revenue.state.mn.us/sales-tax-rate-calculator
+Mississippi,mississippi,7,yes,,,https://www.dor.ms.gov/business/sales-use-tax/sales-tax-rates,
+Missouri,missouri,4.225,yes,,,https://dor.mo.gov/taxation/business/tax-types/sales-use/,https://dor.mo.gov/taxation/business/tax-types/sales-use/rate-map.html
+Montana,montana,0,no,,,https://revenue.mt.gov/taxes/general-sales-tax,
+Nebraska,nebraska,5.5,yes,5.5,7.5,https://revenue.nebraska.gov/businesses/sales-and-use-tax,https://revenue.nebraska.gov/businesses/local-sales-and-use-tax-rates
+Nevada,nevada,6.85,yes,7.1,8.375,https://tax.nv.gov/tax-types/sales-tax-use-tax/,
+New Hampshire,new-hampshire,0,no,,,https://www.revenue.nh.gov/faq/does-new-hampshire-have-sales-tax,
+New Jersey,new-jersey,6.625,no,,,https://www.nj.gov/treasury/taxation/businesses/salestax/index.shtml,
+New Mexico,new-mexico,4.875,yes,5.125,8.6875,https://www.tax.newmexico.gov/businesses/gross-receipts-overview/,https://www.tax.newmexico.gov/governments/gross-receipts-location-code-and-tax-rate-map/
+New York,new-york,4,yes,7,8.875,https://www.tax.ny.gov/bus/st/rates.htm,https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf
+North Carolina,north-carolina,4.75,yes,6.75,8.25,https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates,https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates
+North Dakota,north-dakota,5,yes,,,https://www.tax.nd.gov/business/sales-and-use-tax,https://tap.tax.nd.gov/?link=RateLookup
+Ohio,ohio,5.75,yes,,,https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use/,https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026
+Oklahoma,oklahoma,4.5,yes,,,https://oklahoma.gov/tax/businesses/sales-use-tax.html,https://taxproject.csa.ou.edu/Rate_Locator
+Oregon,oregon,0,no,,,https://www.oregon.gov/dor/programs/businesses/pages/sales-tax.aspx,
+Pennsylvania,pennsylvania,6,yes,6,8,https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/local-sales-tax,
+Rhode Island,rhode-island,7,no,,,https://tax.ri.gov/tax-sections/sales-excise-taxes/sales-use-tax,
+South Carolina,south-carolina,6,yes,,,https://dor.sc.gov/tax/sales,https://dor.sc.gov/sites/dor/files/forms/ST575.pdf
+South Dakota,south-dakota,4.2,yes,,,https://dor.sd.gov/businesses/taxes/sales-use-tax/,https://dor.sd.gov/businesses/taxes/municipal-tax/
+Tennessee,tennessee,7,yes,8.5,9.75,https://www.tn.gov/revenue/taxes/sales-and-use-tax/local-sales-tax.html,
+Texas,texas,6.25,yes,6.25,8.25,https://comptroller.texas.gov/taxes/sales/,https://gis.cpa.texas.gov/search/
+Utah,utah,4.85,yes,,,https://files.tax.utah.gov/tax/salestax/rate/26q1combined.pdf,
+Vermont,vermont,6,yes,6,7,https://tax.vermont.gov/business/sales-and-use-tax,https://tax.vermont.gov/business/local-option-tax
+Virginia,virginia,4.3,yes,5.3,7,https://www.tax.virginia.gov/retail-sales-and-use-tax,https://www.tax.virginia.gov/sales-tax-rate-and-locality-code-lookup
+Washington,washington,6.5,yes,7.6,10.7,https://dor.wa.gov/taxes-rates/retail-sales-tax,https://dor.wa.gov/taxes-rates/sales-use-tax-rates/local-sales-use-tax/local-sales-use-tax-rate-table
+West Virginia,west-virginia,6,yes,6,7,https://tax.wv.gov/Business/SalesAndUseTax/MunicipalSalesAndUseTax/Pages/MunicipalSalesAndUseTax.aspx,
+Wisconsin,wisconsin,5,yes,5,7.9,https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx,
+Wyoming,wyoming,4,yes,,,https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs,https://excise-tax-div.wyo.gov/sales-use-tax-rate-charts

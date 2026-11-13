@@ -1,0 +1,514 @@
+{
+ "states": [
+  {
+   "state": "Alabama",
+   "slug": "alabama",
+   "state_rate": 4,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.revenue.alabama.gov/sales-use/tax-rates/",
+   "local_rate_lookup": "https://www.alabamainteractive.org/ador_taxrate_lookup/welcome.action"
+  },
+  {
+   "state": "Alaska",
+   "slug": "alaska",
+   "state_rate": 0,
+   "local_taxes": "yes",
+   "min_combined_rate": 0,
+   "max_combined_rate": 7,
+   "source": "https://www.commerce.alaska.gov/web/dcra/LocalGovernmentResourceDesk/TaxationAssessment/SalesTax.aspx",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Arizona",
+   "slug": "arizona",
+   "state_rate": 5.6,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_07012026.pdf",
+   "local_rate_lookup": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_07012026.pdf"
+  },
+  {
+   "state": "Arkansas",
+   "slug": "arkansas",
+   "state_rate": 6.5,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/sales-use-tax-rates/state-sales-use-tax-rates/",
+   "local_rate_lookup": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/sales-use-tax-rates/city-and-county-sales-use-tax-rates/"
+  },
+  {
+   "state": "California",
+   "slug": "california",
+   "state_rate": 7.25,
+   "local_taxes": "yes",
+   "min_combined_rate": 7.25,
+   "max_combined_rate": 11.75,
+   "source": "https://www.cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm",
+   "local_rate_lookup": "https://www.cdtfa.ca.gov/taxes-and-fees/rates.aspx"
+  },
+  {
+   "state": "Colorado",
+   "slug": "colorado",
+   "state_rate": 2.9,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://tax.colorado.gov/sales-tax-guide",
+   "local_rate_lookup": "https://salestaxlookup.colorado.gov/"
+  },
+  {
+   "state": "Connecticut",
+   "slug": "connecticut",
+   "state_rate": 6.35,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://portal.ct.gov/drs/sales-tax/tax-information",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Delaware",
+   "slug": "delaware",
+   "state_rate": 0,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "District of Columbia",
+   "slug": "district-of-columbia",
+   "state_rate": 6,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://otr.cfo.dc.gov/page/sales-and-use-tax-faqs",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Florida",
+   "slug": "florida",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 8,
+   "source": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+   "local_rate_lookup": "https://floridarevenue.com/Forms_library/current/dr15dss_26.pdf"
+  },
+  {
+   "state": "Georgia",
+   "slug": "georgia",
+   "state_rate": 4,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 9,
+   "source": "https://dor.georgia.gov/sales-tax-rates-general",
+   "local_rate_lookup": "https://dor.georgia.gov/sales-tax-rates-general"
+  },
+  {
+   "state": "Hawaii",
+   "slug": "hawaii",
+   "state_rate": 4,
+   "local_taxes": "yes",
+   "min_combined_rate": 4,
+   "max_combined_rate": 4.5,
+   "source": "https://tax.hawaii.gov/geninfo/get/",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Idaho",
+   "slug": "idaho",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://tax.idaho.gov/taxes/sales-use/online-guide/",
+   "local_rate_lookup": "https://tax.idaho.gov/taxes/sales-use/sales-tax/local-sales-tax/"
+  },
+  {
+   "state": "Illinois",
+   "slug": "illinois",
+   "state_rate": 6.25,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://tax.illinois.gov/research/taxinformation/sales/rot/pio-101.html",
+   "local_rate_lookup": "https://mytax.illinois.gov/"
+  },
+  {
+   "state": "Indiana",
+   "slug": "indiana",
+   "state_rate": 7,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.in.gov/dor/i-am-a/business-corp/sales-tax/",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Iowa",
+   "slug": "iowa",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 7,
+   "source": "https://revenue.iowa.gov/taxes/tax-guidance/general/iowa-taxfee-descriptions-and-rates",
+   "local_rate_lookup": "https://tax-mapper.iowa.gov/"
+  },
+  {
+   "state": "Kansas",
+   "slug": "kansas",
+   "state_rate": 6.5,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Kentucky",
+   "slug": "kentucky",
+   "state_rate": 6,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Louisiana",
+   "slug": "louisiana",
+   "state_rate": 5,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax/what-is-the-sales-tax-rate-in-louisiana/",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Maine",
+   "slug": "maine",
+   "state_rate": 5.5,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.maine.gov/revenue/taxes/sales-use-service-provider-tax/rates-due-dates",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Maryland",
+   "slug": "maryland",
+   "state_rate": 6,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.marylandtaxes.gov/faq/sales-use.php",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Massachusetts",
+   "slug": "massachusetts",
+   "state_rate": 6.25,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.mass.gov/guides/sales-and-use-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Michigan",
+   "slug": "michigan",
+   "state_rate": 6,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Minnesota",
+   "slug": "minnesota",
+   "state_rate": 6.875,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.revenue.state.mn.us/guide/taxes-and-rates",
+   "local_rate_lookup": "https://www.revenue.state.mn.us/sales-tax-rate-calculator"
+  },
+  {
+   "state": "Mississippi",
+   "slug": "mississippi",
+   "state_rate": 7,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.dor.ms.gov/business/sales-use-tax/sales-tax-rates",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Missouri",
+   "slug": "missouri",
+   "state_rate": 4.225,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/",
+   "local_rate_lookup": "https://dor.mo.gov/taxation/business/tax-types/sales-use/rate-map.html"
+  },
+  {
+   "state": "Montana",
+   "slug": "montana",
+   "state_rate": 0,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://revenue.mt.gov/taxes/general-sales-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Nebraska",
+   "slug": "nebraska",
+   "state_rate": 5.5,
+   "local_taxes": "yes",
+   "min_combined_rate": 5.5,
+   "max_combined_rate": 7.5,
+   "source": "https://revenue.nebraska.gov/businesses/sales-and-use-tax",
+   "local_rate_lookup": "https://revenue.nebraska.gov/businesses/local-sales-and-use-tax-rates"
+  },
+  {
+   "state": "Nevada",
+   "slug": "nevada",
+   "state_rate": 6.85,
+   "local_taxes": "yes",
+   "min_combined_rate": 7.1,
+   "max_combined_rate": 8.375,
+   "source": "https://tax.nv.gov/tax-types/sales-tax-use-tax/",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "New Hampshire",
+   "slug": "new-hampshire",
+   "state_rate": 0,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.revenue.nh.gov/faq/does-new-hampshire-have-sales-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "New Jersey",
+   "slug": "new-jersey",
+   "state_rate": 6.625,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.nj.gov/treasury/taxation/businesses/salestax/index.shtml",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "New Mexico",
+   "slug": "new-mexico",
+   "state_rate": 4.875,
+   "local_taxes": "yes",
+   "min_combined_rate": 5.125,
+   "max_combined_rate": 8.6875,
+   "source": "https://www.tax.newmexico.gov/businesses/gross-receipts-overview/",
+   "local_rate_lookup": "https://www.tax.newmexico.gov/governments/gross-receipts-location-code-and-tax-rate-map/"
+  },
+  {
+   "state": "New York",
+   "slug": "new-york",
+   "state_rate": 4,
+   "local_taxes": "yes",
+   "min_combined_rate": 7,
+   "max_combined_rate": 8.875,
+   "source": "https://www.tax.ny.gov/bus/st/rates.htm",
+   "local_rate_lookup": "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf"
+  },
+  {
+   "state": "North Carolina",
+   "slug": "north-carolina",
+   "state_rate": 4.75,
+   "local_taxes": "yes",
+   "min_combined_rate": 6.75,
+   "max_combined_rate": 8.25,
+   "source": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates",
+   "local_rate_lookup": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-rates/current-sales-and-use-tax-rates"
+  },
+  {
+   "state": "North Dakota",
+   "slug": "north-dakota",
+   "state_rate": 5,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.tax.nd.gov/business/sales-and-use-tax",
+   "local_rate_lookup": "https://tap.tax.nd.gov/?link=RateLookup"
+  },
+  {
+   "state": "Ohio",
+   "slug": "ohio",
+   "state_rate": 5.75,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://tax.ohio.gov/business/ohio-business-taxes/sales-and-use/",
+   "local_rate_lookup": "https://tax.ohio.gov/business/sales-and-use-tax/rate-tables/by-county-q4-2026"
+  },
+  {
+   "state": "Oklahoma",
+   "slug": "oklahoma",
+   "state_rate": 4.5,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://oklahoma.gov/tax/businesses/sales-use-tax.html",
+   "local_rate_lookup": "https://taxproject.csa.ou.edu/Rate_Locator"
+  },
+  {
+   "state": "Oregon",
+   "slug": "oregon",
+   "state_rate": 0,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://www.oregon.gov/dor/programs/businesses/pages/sales-tax.aspx",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Pennsylvania",
+   "slug": "pennsylvania",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 8,
+   "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax/local-sales-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Rhode Island",
+   "slug": "rhode-island",
+   "state_rate": 7,
+   "local_taxes": "no",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://tax.ri.gov/tax-sections/sales-excise-taxes/sales-use-tax",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "South Carolina",
+   "slug": "south-carolina",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://dor.sc.gov/tax/sales",
+   "local_rate_lookup": "https://dor.sc.gov/sites/dor/files/forms/ST575.pdf"
+  },
+  {
+   "state": "South Dakota",
+   "slug": "south-dakota",
+   "state_rate": 4.2,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://dor.sd.gov/businesses/taxes/sales-use-tax/",
+   "local_rate_lookup": "https://dor.sd.gov/businesses/taxes/municipal-tax/"
+  },
+  {
+   "state": "Tennessee",
+   "slug": "tennessee",
+   "state_rate": 7,
+   "local_taxes": "yes",
+   "min_combined_rate": 8.5,
+   "max_combined_rate": 9.75,
+   "source": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/local-sales-tax.html",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Texas",
+   "slug": "texas",
+   "state_rate": 6.25,
+   "local_taxes": "yes",
+   "min_combined_rate": 6.25,
+   "max_combined_rate": 8.25,
+   "source": "https://comptroller.texas.gov/taxes/sales/",
+   "local_rate_lookup": "https://gis.cpa.texas.gov/search/"
+  },
+  {
+   "state": "Utah",
+   "slug": "utah",
+   "state_rate": 4.85,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://files.tax.utah.gov/tax/salestax/rate/26q1combined.pdf",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Vermont",
+   "slug": "vermont",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 7,
+   "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+   "local_rate_lookup": "https://tax.vermont.gov/business/local-option-tax"
+  },
+  {
+   "state": "Virginia",
+   "slug": "virginia",
+   "state_rate": 4.3,
+   "local_taxes": "yes",
+   "min_combined_rate": 5.3,
+   "max_combined_rate": 7,
+   "source": "https://www.tax.virginia.gov/retail-sales-and-use-tax",
+   "local_rate_lookup": "https://www.tax.virginia.gov/sales-tax-rate-and-locality-code-lookup"
+  },
+  {
+   "state": "Washington",
+   "slug": "washington",
+   "state_rate": 6.5,
+   "local_taxes": "yes",
+   "min_combined_rate": 7.6,
+   "max_combined_rate": 10.7,
+   "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+   "local_rate_lookup": "https://dor.wa.gov/taxes-rates/sales-use-tax-rates/local-sales-use-tax/local-sales-use-tax-rate-table"
+  },
+  {
+   "state": "West Virginia",
+   "slug": "west-virginia",
+   "state_rate": 6,
+   "local_taxes": "yes",
+   "min_combined_rate": 6,
+   "max_combined_rate": 7,
+   "source": "https://tax.wv.gov/Business/SalesAndUseTax/MunicipalSalesAndUseTax/Pages/MunicipalSalesAndUseTax.aspx",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Wisconsin",
+   "slug": "wisconsin",
+   "state_rate": 5,
+   "local_taxes": "yes",
+   "min_combined_rate": 5,
+   "max_combined_rate": 7.9,
+   "source": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+   "local_rate_lookup": ""
+  },
+  {
+   "state": "Wyoming",
+   "slug": "wyoming",
+   "state_rate": 4,
+   "local_taxes": "yes",
+   "min_combined_rate": "",
+   "max_combined_rate": "",
+   "source": "https://excise-tax-div.wyo.gov/general-administrative/excise-tax-faqs",
+   "local_rate_lookup": "https://excise-tax-div.wyo.gov/sales-use-tax-rate-charts"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "federal_minimum_wage": 7.25,
+ "federal_tipped_cash_wage": 2.13,
+ "sources": {
+  "minimum_wage": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+  "tipped": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped"
+ },
+ "retrieved": "2026-11-05",
+ "states": [
+  {
+   "state": "Alabama",
+   "slug": "alabama",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Alabama has no state minimum wage law, so the federal $7.25 applies.",
+   "page": "https://paycheckgauge.com/alabama-minimum-wage/"
+  },
+  {
+   "state": "Alaska",
+   "slug": "alaska",
+   "minimum_wage": 14,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 14,
+   "max_tip_credit": "",
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Arizona",
+   "slug": "arizona",
+   "minimum_wage": 15.15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 12.15,
+   "max_tip_credit": 3,
+   "notes": "",
+   "page": "https://paycheckgauge.com/arizona-minimum-wage/"
+  },
+  {
+   "state": "Arkansas",
+   "slug": "arkansas",
+   "minimum_wage": 11,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.63,
+   "max_tip_credit": 8.37,
+   "notes": "Applies to employers with 4 or more employees.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "California",
+   "slug": "california",
+   "minimum_wage": 16.9,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 16.9,
+   "max_tip_credit": "",
+   "notes": "",
+   "page": "https://paycheckgauge.com/california-minimum-wage/"
+  },
+  {
+   "state": "Colorado",
+   "slug": "colorado",
+   "minimum_wage": 15.16,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 12.14,
+   "max_tip_credit": 3.02,
+   "notes": "",
+   "page": "https://paycheckgauge.com/colorado-minimum-wage/"
+  },
+  {
+   "state": "Connecticut",
+   "slug": "connecticut",
+   "minimum_wage": 16.94,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 6.38,
+   "max_tip_credit": 10.56,
+   "notes": "$6.38 in hotels and restaurants; $8.23 for bartenders who customarily receive tips.",
+   "page": "https://paycheckgauge.com/connecticut-minimum-wage/"
+  },
+  {
+   "state": "Delaware",
+   "slug": "delaware",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.23,
+   "max_tip_credit": 12.77,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "District of Columbia",
+   "slug": "district-of-columbia",
+   "minimum_wage": 18.4,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 10.3,
+   "max_tip_credit": 8.1,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Florida",
+   "slug": "florida",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 11.98,
+   "max_tip_credit": 3.02,
+   "notes": "",
+   "page": "https://paycheckgauge.com/florida-minimum-wage/"
+  },
+  {
+   "state": "Georgia",
+   "slug": "georgia",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Georgia's state rate is $5.15, but employers covered by federal law must pay the federal $7.25.",
+   "page": "https://paycheckgauge.com/georgia-minimum-wage/"
+  },
+  {
+   "state": "Hawaii",
+   "slug": "hawaii",
+   "minimum_wage": 16,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 14.75,
+   "max_tip_credit": 1.25,
+   "notes": "The tip credit is allowed only if the employee’s wages plus tips are at least $7.00 more than the minimum wage.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Idaho",
+   "slug": "idaho",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 3.35,
+   "max_tip_credit": 3.9,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Illinois",
+   "slug": "illinois",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 9,
+   "max_tip_credit": 6,
+   "notes": "Applies to employers with 4 or more employees, excluding family members.",
+   "page": "https://paycheckgauge.com/illinois-minimum-wage/"
+  },
+  {
+   "state": "Indiana",
+   "slug": "indiana",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "",
+   "page": "https://paycheckgauge.com/indiana-minimum-wage/"
+  },
+  {
+   "state": "Iowa",
+   "slug": "iowa",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 4.35,
+   "max_tip_credit": 2.9,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Kansas",
+   "slug": "kansas",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Kentucky",
+   "slug": "kentucky",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "",
+   "page": "https://paycheckgauge.com/kentucky-minimum-wage/"
+  },
+  {
+   "state": "Louisiana",
+   "slug": "louisiana",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Louisiana has no state minimum wage law, so the federal $7.25 applies.",
+   "page": "https://paycheckgauge.com/louisiana-minimum-wage/"
+  },
+  {
+   "state": "Maine",
+   "slug": "maine",
+   "minimum_wage": 15.1,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 7.55,
+   "max_tip_credit": 7.55,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Maryland",
+   "slug": "maryland",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 3.63,
+   "max_tip_credit": 11.37,
+   "notes": "",
+   "page": "https://paycheckgauge.com/maryland-minimum-wage/"
+  },
+  {
+   "state": "Massachusetts",
+   "slug": "massachusetts",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 6.75,
+   "max_tip_credit": 8.25,
+   "notes": "",
+   "page": "https://paycheckgauge.com/massachusetts-minimum-wage/"
+  },
+  {
+   "state": "Michigan",
+   "slug": "michigan",
+   "minimum_wage": 13.73,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 5.49,
+   "max_tip_credit": 8.24,
+   "notes": "Scheduled to rise to $15.00 on January 1, 2027.",
+   "page": "https://paycheckgauge.com/michigan-minimum-wage/"
+  },
+  {
+   "state": "Minnesota",
+   "slug": "minnesota",
+   "minimum_wage": 11.41,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 11.41,
+   "max_tip_credit": "",
+   "notes": "",
+   "page": "https://paycheckgauge.com/minnesota-minimum-wage/"
+  },
+  {
+   "state": "Mississippi",
+   "slug": "mississippi",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Mississippi has no state minimum wage law, so the federal $7.25 applies.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Missouri",
+   "slug": "missouri",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 7.5,
+   "max_tip_credit": 7.5,
+   "notes": "",
+   "page": "https://paycheckgauge.com/missouri-minimum-wage/"
+  },
+  {
+   "state": "Montana",
+   "slug": "montana",
+   "minimum_wage": 10.85,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 10.85,
+   "max_tip_credit": "",
+   "notes": "For businesses with gross annual sales over $110,000. $10.85 for businesses with gross annual sales over $110,000; $4.00 for small businesses not covered by the federal FLSA.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Nebraska",
+   "slug": "nebraska",
+   "minimum_wage": 15,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 12.87,
+   "notes": "Applies to employers with 4 or more employees.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Nevada",
+   "slug": "nevada",
+   "minimum_wage": 12,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 12,
+   "max_tip_credit": "",
+   "notes": "",
+   "page": "https://paycheckgauge.com/nevada-minimum-wage/"
+  },
+  {
+   "state": "New Hampshire",
+   "slug": "new-hampshire",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 3.27,
+   "max_tip_credit": 3.98,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "New Jersey",
+   "slug": "new-jersey",
+   "minimum_wage": 15.92,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 6.05,
+   "max_tip_credit": 9.87,
+   "notes": "$15.23 for employers with fewer than 6 employees and for seasonal work.",
+   "page": "https://paycheckgauge.com/new-jersey-minimum-wage/"
+  },
+  {
+   "state": "New Mexico",
+   "slug": "new-mexico",
+   "minimum_wage": 12,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 3,
+   "max_tip_credit": 9,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "New York",
+   "slug": "new-york",
+   "minimum_wage": 16,
+   "tipped_rule": "varies",
+   "tipped_cash_wage": "",
+   "max_tip_credit": "",
+   "notes": "$17.00 in New York City, Nassau, Suffolk and Westchester counties; $16.00 in the rest of the state. Tipped workers’ minimum wage rates vary by region and type of employer (New York State Department of Labor).",
+   "page": "https://paycheckgauge.com/new-york-minimum-wage/"
+  },
+  {
+   "state": "North Carolina",
+   "slug": "north-carolina",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "",
+   "page": "https://paycheckgauge.com/north-carolina-minimum-wage/"
+  },
+  {
+   "state": "North Dakota",
+   "slug": "north-dakota",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 4.86,
+   "max_tip_credit": 2.39,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Ohio",
+   "slug": "ohio",
+   "minimum_wage": 11,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 5.5,
+   "max_tip_credit": 5.5,
+   "notes": "For employers with annual gross receipts of $405,000 or more; $7.25 below that. Employers with annual gross receipts of $405,000 or more.",
+   "page": "https://paycheckgauge.com/ohio-minimum-wage/"
+  },
+  {
+   "state": "Oklahoma",
+   "slug": "oklahoma",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "For employers with 10 or more full-time employees at one location or sales over $100,000; other employers may pay $2.00 under state law, but federal law sets $7.25 for covered employers.",
+   "page": "https://paycheckgauge.com/oklahoma-minimum-wage/"
+  },
+  {
+   "state": "Oregon",
+   "slug": "oregon",
+   "minimum_wage": 15.55,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 15.55,
+   "max_tip_credit": "",
+   "notes": "Standard rate; $16.80 in the Portland metro area and $14.55 in non-urban counties. $15.55 standard statewide; $16.80 in the Portland metro area; $14.55 in nonurban counties.",
+   "page": "https://paycheckgauge.com/oregon-minimum-wage/"
+  },
+  {
+   "state": "Pennsylvania",
+   "slug": "pennsylvania",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.83,
+   "max_tip_credit": 4.42,
+   "notes": "",
+   "page": "https://paycheckgauge.com/pennsylvania-minimum-wage/"
+  },
+  {
+   "state": "Rhode Island",
+   "slug": "rhode-island",
+   "minimum_wage": 16,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 3.89,
+   "max_tip_credit": 12.11,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "South Carolina",
+   "slug": "south-carolina",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "South Carolina has no state minimum wage law, so the federal $7.25 applies.",
+   "page": "https://paycheckgauge.com/south-carolina-minimum-wage/"
+  },
+  {
+   "state": "South Dakota",
+   "slug": "south-dakota",
+   "minimum_wage": 11.85,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 5.93,
+   "max_tip_credit": 5.92,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Tennessee",
+   "slug": "tennessee",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Tennessee has no state minimum wage law, so the federal $7.25 applies.",
+   "page": "https://paycheckgauge.com/tennessee-minimum-wage/"
+  },
+  {
+   "state": "Texas",
+   "slug": "texas",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Texas adopts the federal minimum wage by reference.",
+   "page": "https://paycheckgauge.com/texas-minimum-wage/"
+  },
+  {
+   "state": "Utah",
+   "slug": "utah",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "",
+   "page": "https://paycheckgauge.com/utah-minimum-wage/"
+  },
+  {
+   "state": "Vermont",
+   "slug": "vermont",
+   "minimum_wage": 14.42,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 7.21,
+   "max_tip_credit": 7.21,
+   "notes": "",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Virginia",
+   "slug": "virginia",
+   "minimum_wage": 12.77,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 10.64,
+   "notes": "",
+   "page": "https://paycheckgauge.com/virginia-minimum-wage/"
+  },
+  {
+   "state": "Washington",
+   "slug": "washington",
+   "minimum_wage": 17.13,
+   "tipped_rule": "full_minimum_wage_before_tips",
+   "tipped_cash_wage": 17.13,
+   "max_tip_credit": "",
+   "notes": "",
+   "page": "https://paycheckgauge.com/washington-minimum-wage/"
+  },
+  {
+   "state": "West Virginia",
+   "slug": "west-virginia",
+   "minimum_wage": 8.75,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.62,
+   "max_tip_credit": 6.13,
+   "notes": "For employers with 6 or more employees at one location.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  },
+  {
+   "state": "Wisconsin",
+   "slug": "wisconsin",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.33,
+   "max_tip_credit": 4.92,
+   "notes": "",
+   "page": "https://paycheckgauge.com/wisconsin-minimum-wage/"
+  },
+  {
+   "state": "Wyoming",
+   "slug": "wyoming",
+   "minimum_wage": 7.25,
+   "tipped_rule": "tip_credit_allowed",
+   "tipped_cash_wage": 2.13,
+   "max_tip_credit": 5.12,
+   "notes": "Wyoming's state rate is $5.15, but employers covered by federal law must pay the federal $7.25.",
+   "page": "https://paycheckgauge.com/minimum-wage-by-state/"
+  }
+ ]
+}
