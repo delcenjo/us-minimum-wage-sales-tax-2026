@@ -1,6 +1,6 @@
 # U.S. minimum wage and sales tax by state, 2026
 
-Two small, clean datasets for all 50 states and the District of Columbia, compiled from official sources and checked by hand:
+Two small, clean datasets for all 50 states and the District of Columbia, compiled from official sources:
 
 | File | What it contains |
 |---|---|
